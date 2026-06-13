@@ -13,9 +13,7 @@ Meyve fotoğrafından meyve türünü ve olgunluk durumunu tespit eden, kalan ra
 
 - **Kurum:** İstanbul Arel Üniversitesi, Mühendislik Fakültesi
 - **Ders:** LBLM368 – Derin Öğrenme ve Sınıflandırma Teknikleri
-- **Amaç:** Araştırma ve eğitim (akademik proje)
-- **Grup:** 16
-- **Ekip:** Melih Kutay İ. Kaya · Furkan Erdüvenci · Hasan Yıldız · Beyza Liva Saraç
+- **Amaç:** Araştırma ve eğitim
 - **Veri Seti:** [Fruits Ripeness Classification Dataset – Kaggle](https://www.kaggle.com/datasets/asadullahprl/fruits-ripeness-classification-dataset)
 
 ### Sistem Mimarisi
