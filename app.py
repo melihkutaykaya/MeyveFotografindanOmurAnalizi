@@ -11,7 +11,7 @@ from PIL import Image
 # 1. KONFİGÜRASYON VE SABİTLER
 # =================================================================
 
-BASE_DATA_PATH = './finaldata/' 
+BASE_DATA_PATH = './models/'
 IMAGE_SIZE = (224, 224) 
 
 # --- Model Yolları ---
