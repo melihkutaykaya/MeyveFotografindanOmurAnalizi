@@ -7,10 +7,13 @@
 
 Meyve fotoğrafından meyve türünü ve olgunluk durumunu tespit eden, kalan raf ömrünü tahmin eden derin öğrenme tabanlı iki aşamalı bir sistem. Transfer learning yöntemiyle EfficientNetB0 ve MobileNetV2 mimarileri kullanılmıştır.
 
+> **Akademik Not:** Bu proje, İstanbul Arel Üniversitesi Mühendislik Fakültesi'nde verilen **LBLM368 – Derin Öğrenme ve Sınıflandırma Teknikleri** dersi kapsamında **araştırma ve eğitim amaçlı** geliştirilmiştir. Üretim ortamında kullanım için tasarlanmamıştır.
+
 ### Proje Hakkında
 
 - **Kurum:** İstanbul Arel Üniversitesi, Mühendislik Fakültesi
 - **Ders:** LBLM368 – Derin Öğrenme ve Sınıflandırma Teknikleri
+- **Amaç:** Araştırma ve eğitim (akademik proje)
 - **Grup:** 16
 - **Ekip:** Melih Kutay İ. Kaya · Furkan Erdüvenci · Hasan Yıldız · Beyza Liva Saraç
 - **Veri Seti:** [Fruits Ripeness Classification Dataset – Kaggle](https://www.kaggle.com/datasets/asadullahprl/fruits-ripeness-classification-dataset)
@@ -83,6 +86,8 @@ derin/
 ---
 
 ## English
+
+> **Academic Note:** This project was developed for **research and educational purposes** as part of the *LBLM368 – Deep Learning and Classification Techniques* course at Istanbul Arel University, Faculty of Engineering. It is not intended for production use.
 
 A two-stage deep learning system that identifies fruit type and ripeness from a photo, then estimates remaining shelf life using a weighted probability regression.
 
