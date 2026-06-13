@@ -16,6 +16,12 @@ Meyve fotoğrafından meyve türünü ve olgunluk durumunu tespit eden, kalan ra
 - **Amaç:** Araştırma ve eğitim
 - **Veri Seti:** [Fruits Ripeness Classification Dataset – Kaggle](https://www.kaggle.com/datasets/asadullahprl/fruits-ripeness-classification-dataset)
 
+### Nasıl Çalışır?
+
+1. **Aşama 1 – Meyve Tespiti:** EfficientNetB0 fotoğraftaki meyveyi 5 kategoriden birine sınıflandırır.
+2. **Aşama 2 – Olgunluk Sınıflandırması:** Her meyve için ayrı eğitilmiş MobileNetV2 modeli, meyveyi `unripe`, `ripe` veya `overripe` olarak sınıflandırır.
+3. **Raf Ömrü Tahmini:** Softmax olasılıkları ile her olgunluk sınıfı için önceden tanımlanmış ömür değerlerinin ağırlıklı ortalaması alınarak kalan gün hesaplanır (`L = Σ(P_i × D_i)`).
+
 ### Sistem Mimarisi
 
 ```
